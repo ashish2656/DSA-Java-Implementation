@@ -34,13 +34,50 @@ Problems and algorithms related to array manipulation and operations.
 
 | File | Description | Key Concepts |
 |------|-------------|--------------|
-| `ArrayProblemsTwo.java` | Array manipulation problems including reverse, merge sorted arrays, and move zeros | Array reversal, Two-pointer technique, Merging |
-| `ArrayProblemsThree.java` | Advanced array problems: rotation, sorted-rotated check, and array addition | Array rotation, Circular arrays, Carry addition |
-| `Five_Array_basic_problems.java` | Fundamental array operations and basic problem solving | Array basics, Iteration, Basic operations |
-| `Fourteen_Two_Array_questions.java` | Two-array based problems and solutions | Multi-array operations, Comparisons |
-| `maximum_binary_matrix_area.java` | Find maximum rectangular area in binary matrix | Matrix operations, Area calculation |
+| ArrayProblemsTwo.java | Array manipulation problems including reverse, merge sorted arrays, move zeros | Reversal, Two-pointer, Merging |
+| ArrayProblemsThree.java | Advanced array problems: rotation, sorted-rotated check, array addition | Rotation, Circular arrays, Carry addition |
+| Five_Array_basic_problems.java | Fundamental array operations and basic problem solving | Basics, Iteration |
+| Fourteen_Two_Array_questions.java | Two-array based problems and solutions | Multi-array operations, Comparisons |
+| maximum_binary_matrix_area.java | Find maximum rectangular area in binary matrix | Matrix operations, Area calculation |
+| ReverseArray.java | Reverse an array in-place | Two-pointer swap |
+| MaxMinInArray.java | Find max and min in an array | Single pass tracking |
+| KthMaxMin.java | K-th max and min using heaps | Heaps, Order statistics |
+| Sort012.java | Dutch national flag sort for 0/1/2 | Three-way partition |
+| MoveNegativesOneSide.java | Partition negatives to one side | Stable-ish partition |
+| UnionIntersectionSortedArrays.java | Union and intersection of two sorted arrays | Two-pointer merge |
+| CyclicRotateArrayByOne.java | Cyclically rotate array by one | Rotation |
+| LargestSumSubarray.java | Maximum subarray sum | Kadane |
+| MinimizeMaxHeightDifference.java | Minimize max height difference with +/- k | Greedy bounds |
+| MinJumpsToEnd.java | Minimum jumps to reach array end | Greedy range expansion |
+| FindDuplicateNPlusOne.java | Find duplicate in N+1 integers | Floyd cycle detection |
+| MergeSortedArraysWithoutExtraSpace.java | Merge two sorted arrays in-place | Gap method |
+| KadaneAlgorithm.java | Maximum subarray sum | Kadane |
+| MergeIntervalsArray.java | Merge overlapping intervals | Sorting, Merge |
+| NextPermutationArray.java | Compute next lexicographic permutation | Pivot swap, Reverse suffix |
+| CountInversions.java | Count inversions in array | Merge sort counting |
+| BestTimeToBuySellStock.java | Max profit with one transaction | Min-prefix tracking |
+| PairsWithGivenSum.java | Find distinct pairs summing to target | Hashing |
+| CommonElementsThreeSortedArrays.java | Common elements in three sorted arrays | Three-pointer |
+| RearrangeAlternatingPosNeg.java | Rearrange alternating positive/negative | Stable-ish alternating |
+| SubarrayWithZeroSum.java | Detect zero-sum subarray | Prefix sum set |
+| LargeFactorial.java | Compute large factorial digits | Big integer via array |
+| MaximumProductSubarray.java | Max product subarray | Track min/max products |
+| LongestConsecutiveSubsequence.java | Longest consecutive sequence length | Hash set expansion |
+| MaxProfitTwoTransactions.java | Max profit with two stock transactions | Prefix/suffix profits |
+| ArrayProfitTwoTransactions.java | Wrapper for two-transaction profit | Delegation |
+| ArraySubsetCheck.java | Check if one array is subset of another | Hash set containment |
+| TripletSum.java | Triplets summing to target | Sorting, Two-pointer |
+| TrappingRainWater.java | Water trapped between bars | Two-pointer max tracking |
+| ChocolateDistribution.java | Min difference in chocolate distribution | Sliding window on sorted |
+| SmallestSubarrayWithGivenSum.java | Smallest subarray with sum greater than target | Sliding window |
+| ThreeWayPartition.java | Three-way partition around [low, high] | Dutch flag variant |
+| MinSwapsBringKTogether.java | Min swaps to group elements <= k | Sliding window counts |
+| MinOperationsMakeArrayPalindrome.java | Min merge operations to make array palindrome | Two-pointer merges |
+| MedianTwoSortedEqualSize.java | Median of two sorted arrays equal size | Merge approach |
+| MedianTwoSortedDifferentSize.java | Median of two sorted arrays different size | Binary partition |
+| ElementsMoreThanNByK.java | Elements appearing more than n/k times | Frequency counting |
 
-**Total Files:** 5
+**Total Files:** 42
 
 ---
 
@@ -285,7 +322,7 @@ Other useful programs and utilities.
 
 | Category | Files | Topics Covered |
 |----------|-------|----------------|
-| 📊 Arrays | 5 | Reversal, Rotation, Merging, Matrix operations |
+| 📊 Arrays | 42 | Reversal, Rotation, Merging, Matrix operations, Sliding window, Partitioning |
 | 🔗 Linked Lists | 11 | Singly, Doubly, Circular, Palindrome, Cycle detection |
 | 📚 Stacks | 6 | LIFO operations, Celebrity problem, Stack applications |
 | 🔄 Queues | 3 | Circular queue, FIFO operations |
@@ -302,7 +339,7 @@ Other useful programs and utilities.
 | #️⃣ Hashing | 1 | Hash tables, Collision handling |
 | 🔧 Miscellaneous | 5 | I/O, Browser history, Utilities |
 
-**Total: 77 Java files**
+**Total: 114 Java files**
 
 ---
 
